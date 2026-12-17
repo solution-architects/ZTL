@@ -4,6 +4,7 @@
   "buttons.cancel": "Cancelar",
   "buttons.delete": "Borrar",
   "buttons.save": "Salvar",
+  "footer.title": "Pie de página",
   "messages.error_generic": "Algo salió mal. Por favor, inténtalo de nuevo.",
   "messages.greeting": "¡Hola, {nombre}!",
   "messages.items_count": "Tienes {count} artículos en tu carrito.",

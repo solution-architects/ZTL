@@ -4,6 +4,7 @@
   "buttons.cancel": "Annuler",
   "buttons.delete": "Supprimer",
   "buttons.save": "Sauvegarder",
+  "footer.title": "Pied de page",
   "messages.error_generic": "Quelque chose a mal tourné. Veuillez réessayer.",
   "messages.greeting": "Bonjour, {name} !",
   "messages.items_count": "Vous avez {compte} articles dans votre panier.",

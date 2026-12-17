@@ -4,6 +4,7 @@
   "buttons.cancel": "Abbrechen",
   "buttons.delete": "Löschen",
   "buttons.save": "Speichern",
+  "footer.title": "Fuß",
   "messages.error_generic": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
   "messages.greeting": "Hallo, {name}!",
   "messages.items_count": "Sie haben {zählen} Artikel in Ihrem Warenkorb.",
