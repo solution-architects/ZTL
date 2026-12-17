@@ -1,0 +1,23 @@
+
+{
+  "app": {
+    "title": "My App",
+    "tagline": "Welcome back!"
+  },
+  "nav": {
+    "home": "Home",
+    "settings": "Settings",
+    "logout": "Log out"
+  },
+  "buttons": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete"
+  },
+  "messages": {
+    "greeting": "Hello, {name}!",
+    "items_count": "You have {count} items in your cart.",
+    "save_success": "Your changes have been saved.",
+    "error_generic": "Something went wrong. Please try again."
+  }
+}
