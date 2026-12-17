@@ -5,12 +5,12 @@
   "buttons.delete": "Delete",
   "buttons.save": "Save",
   "footer.title": "Footer",
+  "footnote": "Footnote",
   "messages.error_generic": "Something went wrong. Please try again.",
   "messages.greeting": "Hello, {name}!",
   "messages.items_count": "You have {count} items in your cart.",
   "messages.save_success": "Your changes have been saved.",
   "nav.home": "Home",
   "nav.logout": "Log out",
-  "nav.settings": "Settings",
-  "footnote": "Footnote"
+  "nav.settings": "Settings"
 }
