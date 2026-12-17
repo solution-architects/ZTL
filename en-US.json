@@ -11,5 +11,6 @@
   "messages.save_success": "Your changes have been saved.",
   "nav.home": "Home",
   "nav.logout": "Log out",
-  "nav.settings": "Settings"
+  "nav.settings": "Settings",
+  "footnote": "Footnote"
 }
