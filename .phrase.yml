@@ -5,7 +5,6 @@ phrase:
     sources:
       - file: ./<locale_code>.json
         params:
-          locale_id: <locale_code>
           update_translations: true
   pull:
     targets:
