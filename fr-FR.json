@@ -1,0 +1,14 @@
+{
+  "app.tagline": "Bienvenue!",
+  "app.title": "Mon application",
+  "buttons.cancel": "Annuler",
+  "buttons.delete": "Supprimer",
+  "buttons.save": "Sauvegarder",
+  "messages.error_generic": "Quelque chose a mal tourné. Veuillez réessayer.",
+  "messages.greeting": "Bonjour, {name} !",
+  "messages.items_count": "Vous avez {compte} articles dans votre panier.",
+  "messages.save_success": "Vos changements ont été sauvés.",
+  "nav.home": "Accueil",
+  "nav.logout": "Déconnexion",
+  "nav.settings": "Décors"
+}

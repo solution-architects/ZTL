@@ -1,23 +1,14 @@
-
 {
-  "app": {
-    "title": "My App",
-    "tagline": "Welcome back!"
-  },
-  "nav": {
-    "home": "Home",
-    "settings": "Settings",
-    "logout": "Log out"
-  },
-  "buttons": {
-    "save": "Save",
-    "cancel": "Cancel",
-    "delete": "Delete"
-  },
-  "messages": {
-    "greeting": "Hello, {name}!",
-    "items_count": "You have {count} items in your cart.",
-    "save_success": "Your changes have been saved.",
-    "error_generic": "Something went wrong. Please try again."
-  }
+  "app.tagline": "Welcome back!",
+  "app.title": "My App",
+  "buttons.cancel": "Cancel",
+  "buttons.delete": "Delete",
+  "buttons.save": "Save",
+  "messages.error_generic": "Something went wrong. Please try again.",
+  "messages.greeting": "Hello, {name}!",
+  "messages.items_count": "You have {count} items in your cart.",
+  "messages.save_success": "Your changes have been saved.",
+  "nav.home": "Home",
+  "nav.logout": "Log out",
+  "nav.settings": "Settings"
 }

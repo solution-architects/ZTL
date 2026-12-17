@@ -1,0 +1,14 @@
+{
+  "app.tagline": "¡Bienvenido!",
+  "app.title": "Mi aplicación",
+  "buttons.cancel": "Cancelar",
+  "buttons.delete": "Borrar",
+  "buttons.save": "Salvar",
+  "messages.error_generic": "Algo salió mal. Por favor, inténtalo de nuevo.",
+  "messages.greeting": "¡Hola, {nombre}!",
+  "messages.items_count": "Tienes {count} artículos en tu carrito.",
+  "messages.save_success": "Tus cambios han sido salvados.",
+  "nav.home": "Inicio",
+  "nav.logout": "Cerrar sesión",
+  "nav.settings": "Ambientaciones"
+}

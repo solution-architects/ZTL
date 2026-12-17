@@ -1,0 +1,14 @@
+{
+  "app.tagline": "Bentornato!",
+  "app.title": "La mia app",
+  "buttons.cancel": "Cancella",
+  "buttons.delete": "Elimina",
+  "buttons.save": "Salva",
+  "messages.error_generic": "Qualcosa è andato storto. Per favore, riprova.",
+  "messages.greeting": "Ciao, {name}!",
+  "messages.items_count": "Hai {count} gli articoli nel carrello.",
+  "messages.save_success": "I tuoi cambiamenti sono stati salvati.",
+  "nav.home": "Casa",
+  "nav.logout": "Disconnettersi",
+  "nav.settings": "Impostazioni"
+}

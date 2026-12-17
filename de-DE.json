@@ -1,0 +1,14 @@
+{
+  "app.tagline": "Willkommen zurück!",
+  "app.title": "Meine App",
+  "buttons.cancel": "Abbrechen",
+  "buttons.delete": "Löschen",
+  "buttons.save": "Speichern",
+  "messages.error_generic": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+  "messages.greeting": "Hallo, {name}!",
+  "messages.items_count": "Sie haben {zählen} Artikel in Ihrem Warenkorb.",
+  "messages.save_success": "Ihre Änderungen wurden gespeichert.",
+  "nav.home": "Zuhause",
+  "nav.logout": "Ausloggen",
+  "nav.settings": "Einstellungen"
+}
