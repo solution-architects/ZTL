@@ -4,6 +4,7 @@
   "buttons.cancel": "Annuleren",
   "buttons.delete": "Verwijderen",
   "buttons.save": "Redden",
+  "footer.title": "Voettekst",
   "messages.error_generic": "Er ging iets mis. Probeer het opnieuw.",
   "messages.greeting": "Hallo, {naam}!",
   "messages.items_count": "Je hebt {count} items in je winkelmandje staan.",
