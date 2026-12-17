@@ -1,0 +1,14 @@
+{
+  "app.tagline": "Welkom terug!",
+  "app.title": "Mijn app",
+  "buttons.cancel": "Annuleren",
+  "buttons.delete": "Verwijderen",
+  "buttons.save": "Redden",
+  "messages.error_generic": "Er ging iets mis. Probeer het opnieuw.",
+  "messages.greeting": "Hallo, {naam}!",
+  "messages.items_count": "Je hebt {count} items in je winkelmandje staan.",
+  "messages.save_success": "Je wijzigingen zijn gered.",
+  "nav.home": "Thuis",
+  "nav.logout": "Uitloggen",
+  "nav.settings": "Instellingen"
+}
