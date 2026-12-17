@@ -5,6 +5,7 @@
   "buttons.delete": "Delete",
   "buttons.save": "Save",
   "footer.title": "Footer",
+  "footnote": "Footnote",
   "messages.error_generic": "Something went wrong. Please try again.",
   "messages.greeting": "Hello, {name}!",
   "messages.items_count": "You have {count} items in your cart.",

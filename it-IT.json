@@ -5,6 +5,7 @@
   "buttons.delete": "Elimina",
   "buttons.save": "Salva",
   "footer.title": "Piè di pagina",
+  "footnote": "Nota",
   "messages.error_generic": "Qualcosa è andato storto. Per favore, riprova.",
   "messages.greeting": "Ciao, {name}!",
   "messages.items_count": "Hai {count} gli articoli nel carrello.",
